@@ -290,3 +290,49 @@
   border: 3px solid var(--cor-marrom-claro);
   /* outline:auto; */
 }
+
+/* ===== Responsividade: a tela rola em vez de cortar o formulário ===== */
+.tela-de-registrar {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+.container-formulario,
+.container-visual {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.div {
+  width: min(100%, 35rem);
+  height: auto;
+  min-height: 35rem;
+}
+
+@media (max-width: 1200px) {
+  .div {
+    width: min(100%, 600px);
+    min-height: 570px;
+  }
+}
+
+@media (max-width: 800px) {
+  .container-formulario {
+    width: 100%;
+    padding: 1.25rem;
+  }
+
+  .container-visual {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .divCheckBox p {
+    font-size: 1rem;
+  }
+}

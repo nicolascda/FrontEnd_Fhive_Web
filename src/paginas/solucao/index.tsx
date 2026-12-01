@@ -1,7 +1,7 @@
 import styles from "./styles.module.css";
 import { FooterBar } from "../../componentes/FooterBar";
 import Solucoes from "../../imagens/Solucoes_sem_borda.png";
-import FundoMarromV2 from "../../imagens/FundomarromV2.png";
+import FundoMarromV2 from "../../imagens/FundoMarromV2.png";
 import AutomatizacaoImagem from "../../imagens/AutomatizacaoImagem.jpg";
 import PessoaOlhandoTablet from "../../imagens/PessoaOlhandoTablet.jpg";
 import PessoaEscrevendo from "../../imagens/PessoaEscrevendo.png";

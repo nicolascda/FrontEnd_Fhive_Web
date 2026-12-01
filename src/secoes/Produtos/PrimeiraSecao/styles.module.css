@@ -71,3 +71,66 @@
     object-fit: cover;
     display: block;
 }
+
+/* ===== Responsividade ===== */
+@media (max-width: 1100px) {
+    .BotoesGestao {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+        padding-inline: 2rem;
+    }
+
+    .CardMutavel {
+        margin: 0 2rem;
+    }
+}
+
+@media (max-width: 800px) {
+    .SecaoProdutos {
+        margin-top: 4rem;
+    }
+
+    .TituloCard {
+        padding: 0 1rem;
+        font-size: clamp(1.8rem, 6vw, 2.5rem);
+    }
+
+    .SubtituloCard {
+        padding: 0 1.25rem;
+        font-size: 1.1rem;
+    }
+
+    .BotoesGestao {
+        padding-inline: 1rem;
+    }
+
+    .CardMutavel {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+        margin: 0 1rem;
+    }
+
+    .CardControleTexto,
+    .ImgProdutos {
+        grid-column: 1 / -1;
+    }
+
+    .CardControleTexto {
+        padding-bottom: 1rem;
+    }
+
+    .CardProtudosTexto h3 {
+        width: 100%;
+        font-size: 1.35rem;
+    }
+
+    .CardProtudosTexto p {
+        padding-inline: 1.25rem;
+        font-size: 1.05rem;
+    }
+
+    .ImgProdutos {
+        height: 15rem;
+    }
+}

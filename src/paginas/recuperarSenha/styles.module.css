@@ -233,3 +233,33 @@
         font-size: 0.9rem;
     }
 }
+
+/* ===== Responsividade ===== */
+.tela-recuperar-senha {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    overflow-x: hidden;
+}
+
+.container-formulario,
+.container-visual {
+    height: auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+}
+
+.formulario {
+    max-height: none;
+}
+
+@media (max-width: 800px) {
+    .container-formulario {
+        width: 100%;
+        padding: 1.25rem;
+    }
+
+    .container-visual {
+        display: none;
+    }
+}

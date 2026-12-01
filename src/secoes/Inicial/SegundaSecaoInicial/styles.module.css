@@ -99,3 +99,26 @@
     background-color: #96520e !important;
     border-color: #96520e !important;
 }
+
+/* ===== Responsividade ===== */
+@media (max-width: 760px) {
+    .SegundaSecaoTexto {
+        padding: 3rem 1.25rem 0.5rem;
+    }
+
+    .Carrousel {
+        margin-top: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .divCarrousel {
+        padding: 22px;
+    }
+
+    /* Em telas de toque o carrossel é arrastado; as setas cobririam o texto do card */
+    :global(.swiper-button-prev),
+    :global(.swiper-button-next) {
+        display: none !important;
+    }
+}

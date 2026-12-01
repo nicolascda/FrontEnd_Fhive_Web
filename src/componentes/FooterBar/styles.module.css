@@ -131,3 +131,59 @@
   text-decoration: underline;
   color: blue
 }
+
+/* ===== Responsividade ===== */
+@media (max-width: 1000px) {
+  .footerContainer {
+    margin-top: 6rem;
+    padding: 1.5rem 2rem 1rem;
+  }
+
+  .footerLinhaSuperior {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1.75rem 2.5rem;
+  }
+
+  .footerLinksGrid {
+    flex-wrap: wrap;
+    gap: 2.5rem;
+  }
+
+  .footerDireitaBloco {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 640px) {
+  .footerContainer {
+    margin-top: 4rem;
+    padding: 1.5rem 1.25rem 1rem;
+  }
+
+  .footerLinhaSuperior {
+    flex-direction: column;
+  }
+
+  .footerLogo p {
+    max-width: none;
+  }
+
+  .footerLinksGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .footerLinhaInferior {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .footerIdiomaEtermos {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+}
