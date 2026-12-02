@@ -216,3 +216,44 @@
     font-size: 11px;
   }
 }
+
+/* ===== Responsividade: a tela rola em vez de cortar o formulário ===== */
+.tela-de-login {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+.container-formulario,
+.container-visual {
+  height: auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+.div {
+  width: min(100%, 35rem);
+  height: auto;
+  min-height: 30rem;
+}
+
+@media (max-width: 1200px) {
+  .div {
+    width: min(100%, 600px);
+    min-height: 570px;
+  }
+}
+
+@media (max-width: 800px) {
+  .container-formulario {
+    width: 100%;
+    padding: 1.25rem;
+  }
+
+  .container-visual {
+    display: none;
+  }
+}
+

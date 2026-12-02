@@ -328,3 +328,110 @@
     display: none;
   }
 }
+
+/* ===== Responsividade: celulares e telas pequenas ===== */
+@media (max-width: 760px) {
+  /* Menu rola na horizontal em vez de estourar a largura da tela */
+  .menu {
+    gap: 0.35rem;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .menu::-webkit-scrollbar {
+    display: none;
+  }
+
+  .menu-item {
+    padding: 0.5rem 0.55rem;
+    font-size: 0.82rem;
+  }
+
+  .equipe-texto {
+    max-width: 9rem;
+  }
+
+  .equipe-nome {
+    max-width: 8.5rem;
+  }
+
+  /* Submenu "Sobre" fica fora do contêiner rolável para não ser cortado */
+  .extra-menu {
+    position: fixed;
+    top: 3.5rem;
+    right: 0.75rem;
+    left: auto;
+    transform: none;
+  }
+
+  .acoes-direita {
+    min-width: 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .barra-navegacao {
+    gap: 0.4rem;
+    padding-inline: 0.4rem;
+  }
+
+  .LogoTitulo {
+    font-size: 1rem;
+  }
+
+  .menu-item {
+    padding-inline: 0.4rem;
+    font-size: 0.78rem;
+  }
+
+  .logar {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .barra-navegacao {
+    gap: 0.4rem;
+    padding-inline: 0.45rem;
+  }
+
+  .logo-icone {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+
+  .LogoTitulo {
+    font-size: 1rem;
+  }
+
+  .menu {
+    gap: 0.1rem;
+  }
+
+  .menu-item {
+    padding: 0.45rem 0.4rem;
+    font-size: 0.78rem;
+  }
+
+  .logar {
+    padding-inline: 0.15rem;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .barra-navegacao {
+    gap: 0.3rem;
+  }
+
+  .LogoTitulo {
+    font-size: 0.95rem;
+  }
+
+  .menu-item {
+    padding-inline: 0.25rem;
+    font-size: 0.75rem;
+  }
+}

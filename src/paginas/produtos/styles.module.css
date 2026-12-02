@@ -1,16 +1,17 @@
 .FundoMarrom {
     width: 100%;
-    height: 25rem;
-    display: grid;
-    grid-template-columns: repeat(10, 1fr);
-    grid-template-rows: repeat(5, 1fr);
+    height: clamp(22rem, 32vw, 28rem);
+    display: flex;
     align-items: center;
+    justify-content: center;
     box-sizing: border-box;
     position: relative;
     overflow: hidden;
+
     background-image: url("../../imagens/FundoMarromV2.png");
     background-repeat: no-repeat;
     background-size: cover;
+    background-position: center;
 }
 
 .FundoMarromTexto {
@@ -345,5 +346,22 @@
 
     .ImagemCelular {
         height: 9.25rem;
+    }
+}
+
+/* ===== Responsividade do topo (hero) ===== */
+@media (max-width: 900px) {
+    .FundoMarrom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2.5rem 1.5rem;
+    }
+
+    .FundoMarromTexto {
+        width: 100%;
+        max-width: 40rem;
+        gap: 1.25rem;
     }
 }

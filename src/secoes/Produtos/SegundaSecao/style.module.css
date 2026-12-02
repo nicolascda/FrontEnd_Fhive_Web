@@ -39,3 +39,16 @@
         padding: 0 1.5rem;
     }
 }
+
+@media (max-width: 700px) {
+    .SecaoCompraProdutos h1 {
+        padding: 0 1rem;
+        text-align: center;
+    }
+
+    .MultiplosCardsProdutos {
+        gap: 1.5rem;
+        margin-bottom: 3rem;
+        padding: 0 1rem;
+    }
+}

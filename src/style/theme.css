@@ -18,7 +18,7 @@
     --cor-texto-branco: #FFFFFF;
 
     /* Tamanho Texto */
-    --titulo: 2.25rem;
+    --titulo: clamp(1.6rem, 1rem + 3vw, 2.25rem);
     --subtitulo: 1.15rem;
 
     /* Extras */

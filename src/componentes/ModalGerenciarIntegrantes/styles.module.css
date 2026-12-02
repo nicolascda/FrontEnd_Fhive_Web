@@ -400,3 +400,8 @@
   .rodape { align-items: stretch; flex-direction: column; }
   .rodape button { width: 100%; }
 }
+
+@supports (height: 100dvh) {
+  .modal { max-height: min(92dvh, 900px); }
+  @media (max-width: 760px) { .modal { max-height: 96dvh; } }
+}

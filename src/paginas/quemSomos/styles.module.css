@@ -328,3 +328,60 @@
   margin-top: 0;
   padding-top: 1.3rem;
 }
+
+/* ===== Responsividade ===== */
+@media (max-width: 1000px) {
+  .hero {
+    padding: 1rem 1.5rem;
+  }
+
+  .infoSection,
+  .reverse {
+    gap: 2rem;
+    padding-inline: clamp(1.25rem, 6vw, 3rem);
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.25rem;
+    padding: 2rem 1.25rem 1.5rem;
+  }
+
+  .heroCopy {
+    max-width: 100%;
+  }
+
+  .heroArt {
+    width: min(70%, 260px);
+  }
+
+  .infoSection,
+  .reverse {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.35rem;
+    min-height: 0;
+    padding: 1.75rem 1.25rem;
+  }
+
+  .photoWrap img {
+    width: min(100%, 320px);
+  }
+
+  .infoCopy p {
+    font-size: 0.95rem;
+  }
+
+  .faqSection {
+    padding: 1.75rem 1.1rem 2.25rem;
+  }
+
+  .faqHeader {
+    flex-wrap: wrap;
+  }
+
+  .faqQuestion {
+    font-size: 0.98rem;
+  }
+}

@@ -640,3 +640,7 @@
     gap: 8px 15px;
   }
 }
+
+@supports (height: 100dvh) {
+  .modal { max-height: min(92dvh, 920px); }
+}

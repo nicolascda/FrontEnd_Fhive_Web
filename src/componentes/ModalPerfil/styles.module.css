@@ -585,3 +585,12 @@
     .linha-dado strong { text-align: left; }
     .status-indisponivel, .status-conectado { max-width: 42%; text-align: right; }
 }
+
+/* 100vh inclui a barra do navegador no celular; dvh usa a altura realmente visível */
+@supports (height: 100dvh) {
+    .modal-perfil { height: min(90dvh, 850px); }
+}
+@supports (height: 100dvh) {
+    @media (max-width: 850px) { .modal-perfil { height: 94dvh; } }
+    @media (max-width: 580px) { .modal-perfil { height: 96dvh; } }
+}

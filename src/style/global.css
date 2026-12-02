@@ -20,3 +20,16 @@ body{
     width: 100%;
     height: auto;
 }
+
+/* ===== Responsividade global ===== */
+html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    /* Âncoras (#nosso-objetivo etc.) não ficam escondidas atrás da navbar fixa */
+    scroll-padding-top: 4.5rem;
+}
+
+img,
+video {
+    max-width: 100%;
+}

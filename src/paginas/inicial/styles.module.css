@@ -9,7 +9,7 @@
 
 .FundoMarrom {
   width: 100%;
-  height: 25rem;
+  min-height: 25rem;
   display: grid;
   grid-template-columns: repeat( 10, 1fr);
   grid-template-rows: repeat(5, 1fr);
@@ -122,3 +122,69 @@
   font-weight: normal;
 }
 
+
+/* ===== Responsividade ===== */
+@media (max-width: 1000px) {
+  .QuartaSection {
+    padding: 7rem 2rem 3rem;
+  }
+
+  .QuartaSection h1 {
+    margin-bottom: 3rem;
+  }
+
+  .QuartaSectionDiv {
+    flex-direction: column;
+    gap: 2rem;
+    max-width: 36rem;
+    margin: 0 auto;
+  }
+
+  .QuartaSectionMiniDiv {
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .FundoMarrom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.75rem;
+    padding: 2.5rem 1.5rem;
+  }
+
+  .FundoMarromTexto {
+    width: 100%;
+    max-width: 36rem;
+  }
+
+  .FundoMarromTexto h1 {
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    font-size: clamp(1.75rem, 6vw, 2rem);
+  }
+
+  .FundoMarromTexto p {
+    font-size: clamp(1.05rem, 3.4vw, 1.35rem);
+  }
+
+  .CardGiratorio {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 520px) {
+  .QuartaSection {
+    padding: 5rem 1.25rem 2rem;
+  }
+
+  .QuartaSectionMiniDiv h2 {
+    font-size: 1.4rem;
+  }
+
+  .QuartaSectionMiniDiv p {
+    font-size: 1.05rem;
+  }
+}

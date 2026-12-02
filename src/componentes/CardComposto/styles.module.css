@@ -143,3 +143,72 @@
     display: inline-block; /* Garante que o padding do botão respeite o fluxo do layout */
     margin-top: auto; /* Empurra o botão sempre para a base interna do card */
 }
+
+/* ===== Responsividade: card empilha texto e imagem ===== */
+@media (max-width: 900px) {
+    .TerceiraSecaoCardTrue {
+        flex-direction: column;
+        min-height: 0;
+        margin: 4rem 1.25rem;
+    }
+
+    .TerceiraSecaoImg {
+        width: 100%;
+        max-width: 100%;
+        height: 16rem;
+    }
+
+    .TerceiraSecaoTextoTrue {
+        padding: 1.25rem;
+        gap: 1rem;
+    }
+
+    .TerceiraSecaoTextoCardTrue {
+        gap: 1rem;
+        padding: 1rem;
+        margin-top: 1rem;
+    }
+
+    .TerceiraSecaoTextoCardTrue h2 {
+        margin-bottom: 1.5rem;
+    }
+
+    .TerceiraSecaoCardFalse {
+        flex-direction: column;
+        min-height: 0;
+        margin: 3rem 1.25rem;
+        padding: 16px;
+        gap: 1.25rem;
+    }
+
+    .TerceiraSecaoCardFalse .TerceiraSecaoImg {
+        width: 100%;
+        height: 16rem;
+        max-height: none;
+    }
+
+    .TerceiraSecaoTextoFalse {
+        width: 100%;
+        padding: 0.5rem;
+    }
+
+    .TerceiraSecaoTextoCardFalse h1 {
+        padding-top: 1.5rem;
+    }
+
+    .TerceiraSecaoTextoCardFalse h2 {
+        padding: 0 0.25rem;
+    }
+}
+
+@media (max-width: 520px) {
+    .botaoInicialTerceiraSection {
+        padding: 0.8rem 1.5rem;
+        font-size: 1.05rem;
+    }
+
+    .TerceiraSecaoImg,
+    .TerceiraSecaoCardFalse .TerceiraSecaoImg {
+        height: 13rem;
+    }
+}

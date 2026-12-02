@@ -1,8 +1,8 @@
 .card-equipe {
   position: relative;
   width: calc((100% - 2rem) / 3.5);
-  min-height: 14.2rem;
-  height: 16rem;
+  min-height: 16rem;
+  height: auto;
   display: flex;
   flex-direction: column;
   background-color: #ffffff;
@@ -134,4 +134,18 @@
 
 .menu-acoes button:hover {
   background-color: #bd5500;
+}
+
+/* ===== Responsividade: 3 -> 2 -> 1 cards por linha ===== */
+@media (max-width: 1100px) {
+  .card-equipe {
+    width: calc((100% - 2rem) / 2 - 0.1px);
+  }
+}
+
+@media (max-width: 700px) {
+  .card-equipe {
+    width: 100%;
+    max-width: 26rem;
+  }
 }

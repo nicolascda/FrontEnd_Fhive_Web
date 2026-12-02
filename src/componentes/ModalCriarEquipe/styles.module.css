@@ -1554,3 +1554,7 @@
     font-weight: 600;
     color: var(--cor-cinza);
 }
+
+@supports (height: 100dvh) {
+    .FundoMarrom { height: min(90dvh, 920px); }
+}
