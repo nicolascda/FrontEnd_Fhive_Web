@@ -151,12 +151,7 @@ export function TelaConfiguracoesEquipe() {
                             >
                                 Criar uma equipe
                             </button>
-                            <button
-                                type="button"
-                                onClick={() => setMenuConfiguracaoAberto(false)}
-                            >
-                                Configurações da equipe
-                            </button>
+
                             <button
                                 type="button"
                                 onClick={() => {
